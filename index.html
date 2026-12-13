@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مولّد README لبروفايل GitHub | GitHub Profile README Generator</title>
+  <meta name="description" content="صمّم ملف README لبروفايلك في GitHub بالعربي أو الإنجليزي خلال دقيقة: مهارات، روابط، وإحصائيات. Free GitHub profile README generator with Arabic (RTL) and English support.">
+  <meta property="og:title" content="مولّد README لبروفايل GitHub | GitHub Profile README Generator">
+  <meta property="og:description" content="بروفايل GitHub احترافي بالعربي أو الإنجليزي خلال دقيقة.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span>✨</span> <span data-i18n="appName"></span></div>
+    <div class="actions">
+      <button id="uiLangBtn" type="button" class="ghost"></button>
+      <button id="resetBtn" type="button" class="ghost" data-i18n="reset"></button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="editor" id="form" aria-label="Editor"></section>
+
+    <section class="output" aria-label="Output">
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" class="tab active" data-tab="preview" data-i18n="preview"></button>
+        <button type="button" role="tab" class="tab" data-tab="markdown" data-i18n="markdown"></button>
+        <span class="spacer"></span>
+        <button id="copyBtn" type="button" class="primary" data-i18n="copy"></button>
+        <button id="downloadBtn" type="button" data-i18n="downloadMd"></button>
+      </div>
+      <div id="previewPane" class="pane markdown-body"></div>
+      <textarea id="mdPane" class="pane code" readonly hidden spellcheck="false" aria-label="Markdown"></textarea>
+      <details class="help">
+        <summary data-i18n="howTitle"></summary>
+        <ol id="howList"></ol>
+      </details>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span data-i18n="footer"></span> ·
+    <a href="https://github.com/amenalseady11/github-readme-generator-ar" target="_blank" rel="noopener">GitHub</a>
+  </footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="skills.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
